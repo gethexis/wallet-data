@@ -1,7 +1,7 @@
 {
   "network_id": "multichain",
-  "version": "1.0.0",
-  "updated": "2026-01-05T00:00:00Z",
+  "version": "1.0.1",
+  "updated": "2026-12-19T18:58:21Z",
   "dapps": [
     {
       "id": "uniswap",
@@ -241,6 +241,18 @@
       "social": {
         "twitter": "https://x.com/zapper_fi"
       }
+    },
+    {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "description": "Choose a network, compare token swap quotes and review fees before signing in your wallet.",
+      "url": "https://www.bitpont.com/swap/networks/",
+      "category": "exchange",
+      "supported_chains": ["ethereum", "polygon", "arbitrum", "optimism", "base", "bsc", "avalanche"],
+      "status": "active",
+      "verified": false,
+      "featured": false,
+      "tags": ["swap", "dex", "defi"]
     }
   ]
 }
